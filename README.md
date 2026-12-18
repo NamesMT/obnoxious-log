@@ -22,6 +22,12 @@ obnoxiousLog('Build finished', { duration: 42 })
 
 Run `pnpm play` to test the source in a browser or `pnpm play:useBuild` to try the packaged entry. Click the button to log a message and play a 100 ms tone.
 
+## Releasing
+
+Maintainers can run [Release](https://github.com/NamesMT/obnoxious-log/actions/workflows/release.yml) on `main` with a higher version such as `1.2.3` or `1.2.3-rc.1`. Select **dry-run** to test the build, version bump and release notes without pushing or publishing.
+
+Before the first live run, configure npm trusted publishing for this repository and `release.yml`. The workflow pushes the release commit and tag together, creates the GitHub release and publishes to npm. Prereleases use the `next` tag.
+
 ## License [![License][license-src]][license-href]
 [MIT](./LICENSE) License © 2023 [NamesMT](https://github.com/NamesMT)
 
