@@ -2,7 +2,7 @@
   "name": "obnoxious-log",
   "type": "module",
   "version": "0.69.421",
-  "packageManager": "pnpm@12.4.1",
+  "packageManager": "pnpm@12.29.0",
   "description": "Meme package - https://youtu.be/7vSb1CtCad0?t=303",
   "author": "NamesMT <dangquoctrung123@gmail.com>",
   "license": "MIT",
