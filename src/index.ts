@@ -6,10 +6,13 @@ function playBeep() {
       beepCache.volume = 0.1
     }
 
-    beepCache.play()
+    // Browsers can reject autoplay before the first user interaction.
+    void beepCache.play().catch(() => {})
   }
-  // eslint-disable-next-line node/prefer-global/process
-  else { process.stdout.write('\x07') }
+  else {
+    // eslint-disable-next-line node/prefer-global/process -- avoid a Node import in browsers
+    globalThis.process?.stdout?.write('\x07')
+  }
 }
 
 export default function obnoxiousLog(message: any, ...optionalParams: any[]) {

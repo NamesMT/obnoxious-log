@@ -6,32 +6,19 @@
 [![Bundlejs][bundlejs-src]][bundlejs-href]
 [![jsDocs.io][jsDocs-src]][jsDocs-href]
 
-**obnoxious-log** is my starter/boilerplate for typescript projects.  
-This template assumes you are using Linux, or the included Dev Container.
-
-## Features
-- [x] TypeScript ready!
+Log a message and play a beep. In Node.js the beep uses the terminal bell. Browsers can block audio until the user interacts with the page.
 
 ## Usage
-### Install package:
+
 ```sh
-# pnpm
-pnpm install obnoxious-log
+pnpm add obnoxious-log
 ```
 
-### Import:
 ```ts
-// ESM
 import obnoxiousLog from 'obnoxious-log'
 
-// Browser
-const obnoxiousLog = (await import('https://esm.sh/obnoxious-log')).default
+obnoxiousLog('Build finished', { duration: 42 })
 ```
-
-## Roadmap
-
-- [x] Setting up Dev Container
-- [ ] Become the legendary 10000x developer
 
 ## License [![License][license-src]][license-href]
 [MIT](./LICENSE) License © 2023 [NamesMT](https://github.com/NamesMT)
