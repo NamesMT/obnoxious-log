@@ -3,12 +3,12 @@
   "compilerOptions": {
     "target": "ESNext",
     "lib": ["ESNext", "DOM"],
-    "baseUrl": ".",
     "module": "ESNext",
     "moduleResolution": "Bundler",
     "paths": {
+      "obnoxious-log": ["./src/index.ts"],
       "~/*": [
-        "src/*"
+        "./src/*"
       ]
     },
     "types": [

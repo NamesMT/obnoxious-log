@@ -20,6 +20,8 @@ import obnoxiousLog from 'obnoxious-log'
 obnoxiousLog('Build finished', { duration: 42 })
 ```
 
+Run `pnpm play` to test the source in a browser or `pnpm play:useBuild` to try the packaged entry. Click the button to log a message and play a 100 ms tone.
+
 ## License [![License][license-src]][license-href]
 [MIT](./LICENSE) License © 2023 [NamesMT](https://github.com/NamesMT)
 

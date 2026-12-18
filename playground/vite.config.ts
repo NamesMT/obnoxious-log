@@ -1,12 +1,10 @@
+import { fileURLToPath } from 'node:url'
 import { defineConfig } from 'vite'
 import Inspect from 'vite-plugin-inspect'
-import * as rootPackage from 'obnoxious-log'
 
-// eslint-disable-next-line no-console
-console.log({ rootPackage: JSON.stringify(rootPackage) })
-
-export default defineConfig({
-  plugins: [
-    Inspect(),
-  ],
-})
+export default defineConfig(({ mode }) => ({
+  plugins: [Inspect()],
+  resolve: {
+    alias: mode === 'built' ? undefined : { 'obnoxious-log': fileURLToPath(new URL('../src/index.ts', import.meta.url)) },
+  },
+}))
